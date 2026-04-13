@@ -1,0 +1,484 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Tempolento — proposte logo lumaca</title>
+<link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;600&family=Fraunces:opsz,wght@9..144,400;9..144,500&family=DM+Sans:wght@400;500&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --cream:   #faf4e8;
+    --cream-2: #f3e9d2;
+    --terra:   #c87054;
+    --sage:    #8ba888;
+    --ink:     #3e2e22;
+    --gold:    #d4a75b;
+    --orange:  #e8843a;
+    --teal:    #4c8b8b;
+    --rose:    #d96459;
+    --peach:   #f4b97a;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    font-family: 'DM Sans', sans-serif;
+    background: var(--cream);
+    color: var(--ink);
+    padding: clamp(32px, 4vw, 80px);
+  }
+  header { max-width: 1400px; margin: 0 auto 60px; }
+  header h1 {
+    font-family: 'Fraunces', serif;
+    font-size: clamp(2.4rem, 4vw, 3.6rem);
+    font-weight: 400;
+    margin: 0 0 .3em;
+  }
+  header h1 em { font-family: 'Caveat', cursive; color: var(--terra); font-style: normal; font-size: 1.2em; }
+  header p { font-size: 1.05rem; color: #5a463a; max-width: 60ch; margin: 0; }
+  .ref {
+    margin-top: 24px;
+    display: inline-flex; align-items: center; gap: 14px;
+    background: var(--cream-2);
+    padding: 12px 18px;
+    border-radius: 14px;
+  }
+  .ref img { width: 64px; height: 64px; border-radius: 10px; object-fit: cover; }
+  .ref span { font-family: 'Caveat', cursive; font-size: 1.4rem; color: var(--terra); }
+
+  .grid {
+    max-width: 1400px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 28px;
+  }
+  .card {
+    background: #fff;
+    border: 1px solid rgba(62,46,34,.1);
+    border-radius: 22px;
+    overflow: hidden;
+    transition: transform .25s, box-shadow .25s;
+  }
+  .card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 22px 50px -28px rgba(62,46,34,.4);
+  }
+  .preview {
+    aspect-ratio: 4 / 3;
+    display: grid; place-items: center;
+    background: var(--cream);
+    border-bottom: 1px dashed rgba(62,46,34,.15);
+    padding: 24px;
+  }
+  .preview svg { width: 78%; height: 78%; max-height: 220px; }
+  .meta { padding: 22px 24px 26px; }
+  .meta .num {
+    font-family: 'Caveat', cursive;
+    font-size: 1.4rem;
+    color: var(--sage);
+    line-height: 1;
+  }
+  .meta h3 {
+    font-family: 'Fraunces', serif;
+    font-weight: 500;
+    font-size: 1.4rem;
+    margin: 4px 0 6px;
+  }
+  .meta p { font-size: .92rem; color: #6a564a; line-height: 1.5; margin: 0; }
+
+  .strip {
+    display: flex; gap: 12px; margin-top: 14px;
+    align-items: center;
+  }
+  .strip svg { width: 28px; height: 28px; }
+  .strip .small { font-size: .78rem; color: #999; }
+
+  /* invertito su sfondo scuro per provare contrasto */
+  .preview.dark { background: var(--ink); }
+  .preview.dark svg { color: var(--cream); }
+
+  .footer-note {
+    max-width: 1400px;
+    margin: 60px auto 0;
+    text-align: center;
+    font-family: 'Caveat', cursive;
+    font-size: 1.4rem;
+    color: var(--sage);
+  }
+
+  @media (max-width: 600px) {
+    .grid { grid-template-columns: 1fr; }
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <h1>otto <em>lumache</em> per Tempolento</h1>
+  <p>Otto direzioni stilistiche diverse, partendo dal logo dipinto del profilo Instagram.
+     Ognuna è un SVG vettoriale, scalabile a qualunque dimensione, con un'unica versione monocroma in fondo per i contesti minimal.</p>
+  <div class="ref">
+    <img src="ig-profile.jpg" alt="Logo originale Instagram">
+    <span>logo originale →</span>
+  </div>
+</header>
+
+<div class="grid">
+
+  <!-- ──────────── 1. MOSAICO ──────────── -->
+  <article class="card">
+    <div class="preview">
+      <svg viewBox="0 0 240 200" xmlns="http://www.w3.org/2000/svg">
+        <defs>
+          <radialGradient id="bg1" cx="50%" cy="50%" r="60%">
+            <stop offset="0%" stop-color="#f5c66b"/>
+            <stop offset="100%" stop-color="#e8843a"/>
+          </radialGradient>
+        </defs>
+        <rect width="240" height="200" rx="22" fill="url(#bg1)"/>
+        <!-- snail body -->
+        <path d="M30 150 C30 130 60 122 90 130 C140 145 200 145 215 135 L218 152 C218 158 210 162 200 160 L40 160 C32 160 28 156 30 150 Z"
+              fill="#f6e7c5" stroke="#3e2e22" stroke-width="3" stroke-linejoin="round"/>
+        <!-- foot dots -->
+        <g fill="#3e2e22">
+          <circle cx="55" cy="156" r="2.4"/><circle cx="75" cy="156" r="2.4"/>
+          <circle cx="95" cy="156" r="2.4"/><circle cx="115" cy="156" r="2.4"/>
+          <circle cx="135" cy="156" r="2.4"/><circle cx="155" cy="156" r="2.4"/>
+          <circle cx="175" cy="156" r="2.4"/><circle cx="195" cy="156" r="2.4"/>
+        </g>
+        <!-- antennae -->
+        <path d="M210 138 Q218 110 222 98" stroke="#3e2e22" stroke-width="3" fill="none" stroke-linecap="round"/>
+        <path d="M218 138 Q230 118 234 100" stroke="#3e2e22" stroke-width="3" fill="none" stroke-linecap="round"/>
+        <circle cx="222" cy="98" r="3" fill="#3e2e22"/>
+        <circle cx="234" cy="100" r="3" fill="#3e2e22"/>
+        <!-- mosaic shell -->
+        <g stroke="#3e2e22" stroke-width="2.2" stroke-linejoin="round">
+          <circle cx="115" cy="100" r="50" fill="#f5c66b"/>
+          <path d="M115 50 A50 50 0 0 1 165 100 L115 100 Z" fill="#e8843a"/>
+          <path d="M165 100 A50 50 0 0 1 115 150 L115 100 Z" fill="#d96459"/>
+          <path d="M115 150 A50 50 0 0 1 65 100 L115 100 Z" fill="#4c8b8b"/>
+          <path d="M65 100 A50 50 0 0 1 115 50 L115 100 Z" fill="#7eb5b5"/>
+          <circle cx="115" cy="100" r="32" fill="#f4b97a"/>
+          <path d="M115 68 A32 32 0 0 1 147 100 L115 100 Z" fill="#d96459"/>
+          <path d="M147 100 A32 32 0 0 1 115 132 L115 100 Z" fill="#4c8b8b"/>
+          <path d="M115 132 A32 32 0 0 1 83 100 L115 100 Z" fill="#e8843a"/>
+          <circle cx="115" cy="100" r="14" fill="#f6e7c5"/>
+          <circle cx="115" cy="100" r="4" fill="#3e2e22"/>
+        </g>
+      </svg>
+    </div>
+    <div class="meta">
+      <span class="num">01</span>
+      <h3>Mosaico vetrata</h3>
+      <p>Fedele al logo originale: guscio diviso in spicchi colorati come una vetrata. Caldo, artistico, pieno di carattere.</p>
+    </div>
+  </article>
+
+  <!-- ──────────── 2. LINEA CONTINUA ──────────── -->
+  <article class="card">
+    <div class="preview">
+      <svg viewBox="0 0 240 200" xmlns="http://www.w3.org/2000/svg">
+        <g fill="none" stroke="#3e2e22" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M30 150 C30 90 90 50 140 65 C190 80 200 140 150 145 C110 148 100 105 130 95 C155 87 165 115 145 120"/>
+          <path d="M30 150 L20 158"/>
+          <path d="M180 70 Q188 45 192 30"/>
+          <path d="M192 75 Q205 55 215 38"/>
+          <circle cx="192" cy="30" r="4" fill="#3e2e22"/>
+          <circle cx="215" cy="38" r="4" fill="#3e2e22"/>
+        </g>
+      </svg>
+    </div>
+    <div class="meta">
+      <span class="num">02</span>
+      <h3>Linea continua</h3>
+      <p>Una sola linea fluida, stile editoriale moderno. Pulito, riconoscibile in ogni dimensione, perfetto per il sito web.</p>
+    </div>
+  </article>
+
+  <!-- ──────────── 3. LIBRO-GUSCIO ──────────── -->
+  <article class="card">
+    <div class="preview">
+      <svg viewBox="0 0 240 200" xmlns="http://www.w3.org/2000/svg">
+        <!-- snail body -->
+        <path d="M30 165 C30 145 55 138 80 145 C160 165 195 162 215 152 L218 168 C218 172 215 175 210 175 L40 175 C33 175 28 172 30 165 Z"
+              fill="#f6e7c5" stroke="#3e2e22" stroke-width="3" stroke-linejoin="round"/>
+        <path d="M210 152 Q218 122 222 105" stroke="#3e2e22" stroke-width="3" fill="none" stroke-linecap="round"/>
+        <path d="M220 152 Q232 130 236 112" stroke="#3e2e22" stroke-width="3" fill="none" stroke-linecap="round"/>
+        <circle cx="222" cy="105" r="3" fill="#3e2e22"/>
+        <circle cx="236" cy="112" r="3" fill="#3e2e22"/>
+        <!-- stack of books as shell -->
+        <g stroke="#3e2e22" stroke-width="3" stroke-linejoin="round">
+          <rect x="60" y="120" width="120" height="22" rx="2" fill="#c87054"/>
+          <line x1="68" y1="125" x2="172" y2="125" stroke-width="1.5"/>
+          <line x1="68" y1="137" x2="172" y2="137" stroke-width="1.5"/>
+          <rect x="55" y="98" width="115" height="22" rx="2" fill="#8ba888"/>
+          <line x1="63" y1="103" x2="162" y2="103" stroke-width="1.5"/>
+          <line x1="63" y1="115" x2="162" y2="115" stroke-width="1.5"/>
+          <rect x="65" y="76" width="105" height="22" rx="2" fill="#d4a75b"/>
+          <line x1="73" y1="81" x2="162" y2="81" stroke-width="1.5"/>
+          <line x1="73" y1="93" x2="162" y2="93" stroke-width="1.5"/>
+          <rect x="72" y="54" width="90" height="22" rx="2" fill="#4c8b8b"/>
+          <line x1="80" y1="59" x2="154" y2="59" stroke-width="1.5"/>
+          <line x1="80" y1="71" x2="154" y2="71" stroke-width="1.5"/>
+        </g>
+        <!-- foot dots -->
+        <g fill="#3e2e22">
+          <circle cx="60" cy="171" r="2"/><circle cx="80" cy="171" r="2"/>
+          <circle cx="100" cy="171" r="2"/><circle cx="120" cy="171" r="2"/>
+          <circle cx="140" cy="171" r="2"/><circle cx="160" cy="171" r="2"/>
+          <circle cx="180" cy="171" r="2"/><circle cx="200" cy="171" r="2"/>
+        </g>
+      </svg>
+    </div>
+    <div class="meta">
+      <span class="num">03</span>
+      <h3>Libro-guscio</h3>
+      <p>Il guscio è una pila di libri colorati. Racconta in un colpo d'occhio cosa fa Tempolento. Forte concettualmente.</p>
+    </div>
+  </article>
+
+  <!-- ──────────── 4. SPIRALE CALDA ──────────── -->
+  <article class="card">
+    <div class="preview">
+      <svg viewBox="0 0 240 200" xmlns="http://www.w3.org/2000/svg">
+        <defs>
+          <linearGradient id="warm4" x1="0%" y1="0%" x2="100%" y2="100%">
+            <stop offset="0%" stop-color="#f5c66b"/>
+            <stop offset="50%" stop-color="#e8843a"/>
+            <stop offset="100%" stop-color="#c87054"/>
+          </linearGradient>
+        </defs>
+        <!-- body -->
+        <path d="M25 150 C25 132 55 124 85 132 L195 132 C200 132 204 136 204 142 L204 156 C204 162 200 165 195 165 L40 165 C30 165 22 158 25 150 Z"
+              fill="#f6e7c5" stroke="#3e2e22" stroke-width="3.5" stroke-linejoin="round"/>
+        <!-- antennae -->
+        <path d="M195 138 Q205 110 210 95" stroke="#3e2e22" stroke-width="3.5" fill="none" stroke-linecap="round"/>
+        <path d="M203 138 Q218 118 224 102" stroke="#3e2e22" stroke-width="3.5" fill="none" stroke-linecap="round"/>
+        <circle cx="210" cy="95" r="4" fill="#3e2e22"/>
+        <circle cx="224" cy="102" r="4" fill="#3e2e22"/>
+        <!-- spiral shell -->
+        <circle cx="115" cy="95" r="55" fill="url(#warm4)" stroke="#3e2e22" stroke-width="3.5"/>
+        <path d="M115 95
+                 m -42 0
+                 a 42 42 0 1 1 84 0
+                 a 32 32 0 1 0 -64 0
+                 a 22 22 0 1 1 44 0
+                 a 12 12 0 1 0 -24 0"
+              fill="none" stroke="#3e2e22" stroke-width="3.5" stroke-linecap="round"/>
+        <circle cx="115" cy="95" r="3" fill="#3e2e22"/>
+      </svg>
+    </div>
+    <div class="meta">
+      <span class="num">04</span>
+      <h3>Spirale calda</h3>
+      <p>Spirale geometrica perfetta su sfondo caldo sfumato. Elegante, riconoscibile, scalabile fino al timbro più piccolo.</p>
+    </div>
+  </article>
+
+  <!-- ──────────── 5. MANO DI BIMBO ──────────── -->
+  <article class="card">
+    <div class="preview">
+      <svg viewBox="0 0 240 200" xmlns="http://www.w3.org/2000/svg">
+        <g fill="none" stroke="#3e2e22" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round">
+          <!-- wobbly body -->
+          <path d="M28 156 Q26 138 50 132 Q90 128 140 138 Q190 148 210 138 Q214 154 208 162 Q170 168 100 165 Q40 162 28 156Z" fill="#f6e7c5"/>
+          <!-- foot wobbles -->
+          <path d="M40 162 Q45 168 50 162 M60 163 Q65 169 70 163 M80 163 Q85 169 90 163 M100 164 Q105 170 110 164 M120 164 Q125 170 130 164 M140 164 Q145 170 150 164 M160 163 Q165 169 170 163 M180 162 Q185 168 190 162" stroke-width="2.5"/>
+          <!-- shell -->
+          <path d="M70 110 C70 60 165 60 165 110 C165 145 80 150 95 110 C100 90 140 88 138 110 C137 125 110 128 115 110 C117 100 130 100 128 110"/>
+          <!-- antennae wavy -->
+          <path d="M198 134 Q200 120 195 108 Q190 96 200 88"/>
+          <path d="M210 138 Q215 124 212 110 Q210 96 222 88"/>
+          <circle cx="200" cy="88" r="4" fill="#3e2e22"/>
+          <circle cx="222" cy="88" r="4" fill="#3e2e22"/>
+        </g>
+      </svg>
+    </div>
+    <div class="meta">
+      <span class="num">05</span>
+      <h3>Mano di bimbo</h3>
+      <p>Disegno volutamente "sbilenco", come se l'avesse fatto un bambino. Tenero, immediato, vicino al pubblico della libreria.</p>
+    </div>
+  </article>
+
+  <!-- ──────────── 6. BAUHAUS ──────────── -->
+  <article class="card">
+    <div class="preview">
+      <svg viewBox="0 0 240 200" xmlns="http://www.w3.org/2000/svg">
+        <!-- body trapezoid -->
+        <path d="M30 160 L210 160 L195 130 L50 130 Z" fill="#c87054"/>
+        <!-- shell circle -->
+        <circle cx="115" cy="95" r="55" fill="#d4a75b"/>
+        <circle cx="115" cy="95" r="38" fill="#8ba888"/>
+        <circle cx="115" cy="95" r="22" fill="#4c8b8b"/>
+        <circle cx="115" cy="95" r="8" fill="#3e2e22"/>
+        <!-- antennae rectangles -->
+        <rect x="200" y="100" width="3" height="36" fill="#3e2e22" transform="rotate(-15 200 100)"/>
+        <rect x="212" y="105" width="3" height="36" fill="#3e2e22" transform="rotate(-25 212 105)"/>
+        <circle cx="206" cy="80" r="4" fill="#3e2e22"/>
+        <circle cx="222" cy="86" r="4" fill="#3e2e22"/>
+        <!-- ground line -->
+        <rect x="20" y="160" width="200" height="3" fill="#3e2e22"/>
+      </svg>
+    </div>
+    <div class="meta">
+      <span class="num">06</span>
+      <h3>Bauhaus</h3>
+      <p>Solo forme geometriche pure: cerchio, trapezio, rettangoli. Il guscio sono tre cerchi concentrici. Adulto, modernista.</p>
+    </div>
+  </article>
+
+  <!-- ──────────── 7. FOGLIA ARROTOLATA ──────────── -->
+  <article class="card">
+    <div class="preview">
+      <svg viewBox="0 0 240 200" xmlns="http://www.w3.org/2000/svg">
+        <!-- body -->
+        <path d="M30 155 C30 138 50 132 80 138 C150 152 195 152 215 142 L215 162 C215 168 210 172 200 172 L40 172 C32 172 28 162 30 155 Z"
+              fill="#f6e7c5" stroke="#3e2e22" stroke-width="3" stroke-linejoin="round"/>
+        <g fill="#3e2e22">
+          <circle cx="55" cy="167" r="2"/><circle cx="75" cy="167" r="2"/>
+          <circle cx="95" cy="167" r="2"/><circle cx="115" cy="167" r="2"/>
+          <circle cx="135" cy="167" r="2"/><circle cx="155" cy="167" r="2"/>
+          <circle cx="175" cy="167" r="2"/><circle cx="195" cy="167" r="2"/>
+        </g>
+        <path d="M210 142 Q220 116 226 102" stroke="#3e2e22" stroke-width="3" fill="none" stroke-linecap="round"/>
+        <path d="M218 142 Q230 122 236 108" stroke="#3e2e22" stroke-width="3" fill="none" stroke-linecap="round"/>
+        <circle cx="226" cy="102" r="3" fill="#3e2e22"/>
+        <circle cx="236" cy="108" r="3" fill="#3e2e22"/>
+        <!-- curled leaf shell -->
+        <path d="M65 130 C40 80 130 30 175 70 C210 100 175 145 130 138 C95 132 90 95 120 90 C145 86 155 115 130 118"
+              fill="#8ba888" stroke="#3e2e22" stroke-width="3" stroke-linejoin="round"/>
+        <!-- leaf veins -->
+        <g stroke="#3e2e22" stroke-width="1.5" fill="none" stroke-linecap="round" opacity=".5">
+          <path d="M120 50 L155 80"/>
+          <path d="M100 65 L145 95"/>
+          <path d="M85 85 L130 105"/>
+          <path d="M80 105 L120 115"/>
+        </g>
+      </svg>
+    </div>
+    <div class="meta">
+      <span class="num">07</span>
+      <h3>Foglia arrotolata</h3>
+      <p>Il guscio è una foglia che si arrotola. Naturale, ecologico, sintonizzato con i pannolini lavabili e i giochi di legno.</p>
+    </div>
+  </article>
+
+  <!-- ──────────── 8. SPIRALE TIPOGRAFICA ──────────── -->
+  <article class="card">
+    <div class="preview">
+      <svg viewBox="0 0 240 200" xmlns="http://www.w3.org/2000/svg">
+        <defs>
+          <path id="spiralpath" d="M115 95
+                                   m 0 -60
+                                   a 60 60 0 1 1 -0.1 0
+                                   m 12 12
+                                   a 48 48 0 1 0 0.1 0
+                                   m -12 12
+                                   a 36 36 0 1 1 -0.1 0
+                                   m 12 12
+                                   a 24 24 0 1 0 0.1 0"
+                fill="none"/>
+        </defs>
+        <!-- body -->
+        <path d="M30 150 C30 132 55 125 80 132 C145 148 195 145 210 135 L210 160 C210 166 205 170 195 170 L40 170 C32 170 28 158 30 150 Z"
+              fill="#f6e7c5" stroke="#3e2e22" stroke-width="3" stroke-linejoin="round"/>
+        <path d="M205 138 Q215 112 220 96" stroke="#3e2e22" stroke-width="3" fill="none" stroke-linecap="round"/>
+        <path d="M213 138 Q225 118 230 102" stroke="#3e2e22" stroke-width="3" fill="none" stroke-linecap="round"/>
+        <circle cx="220" cy="96" r="3" fill="#3e2e22"/>
+        <circle cx="230" cy="102" r="3" fill="#3e2e22"/>
+        <!-- shell base -->
+        <circle cx="115" cy="95" r="62" fill="#faf4e8" stroke="#3e2e22" stroke-width="3"/>
+        <!-- text spiral -->
+        <text font-family="Caveat, cursive" font-size="14" font-weight="600" fill="#c87054">
+          <textPath href="#spiralpath" startOffset="0">
+            tempo lento · tempo lento · tempo lento · tempo lento · tempo lento · tempo lento ·
+          </textPath>
+        </text>
+        <use href="#spiralpath" stroke="#c87054" stroke-width="0.5" fill="none" opacity=".3"/>
+      </svg>
+    </div>
+    <div class="meta">
+      <span class="num">08</span>
+      <h3>Spirale tipografica</h3>
+      <p>Il guscio è scritto: "tempo lento · tempo lento" arrotolato a chiocciola. Concettuale, distintivo, perfetto come marchio editoriale.</p>
+    </div>
+  </article>
+
+</div>
+
+<!-- ─── monocrome strip ─── -->
+<header style="margin-top: 80px;">
+  <h1 style="font-size: 1.8rem;">Versioni <em>monocrome</em></h1>
+  <p>Stessi loghi, ridotti all'essenziale: una sola tinta, perfetti per timbri, header, favicon, t-shirt.</p>
+</header>
+
+<div class="grid">
+  <article class="card">
+    <div class="preview dark">
+      <svg viewBox="0 0 240 200" xmlns="http://www.w3.org/2000/svg" color="#faf4e8">
+        <g fill="none" stroke="currentColor" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M30 150 C30 90 90 50 140 65 C190 80 200 140 150 145 C110 148 100 105 130 95 C155 87 165 115 145 120"/>
+          <path d="M30 150 L20 158"/>
+          <path d="M180 70 Q188 45 192 30"/>
+          <path d="M192 75 Q205 55 215 38"/>
+          <circle cx="192" cy="30" r="4" fill="currentColor"/>
+          <circle cx="215" cy="38" r="4" fill="currentColor"/>
+        </g>
+      </svg>
+    </div>
+    <div class="meta">
+      <span class="num">02 · mono</span>
+      <h3>Linea continua, su scuro</h3>
+      <p>La versione del sito attuale, ma ripensata. Funziona su qualsiasi sfondo.</p>
+    </div>
+  </article>
+
+  <article class="card">
+    <div class="preview">
+      <svg viewBox="0 0 240 200" xmlns="http://www.w3.org/2000/svg" color="#3e2e22">
+        <g stroke="currentColor" stroke-width="4" stroke-linejoin="round" fill="none">
+          <circle cx="115" cy="95" r="55"/>
+          <path d="M115 95 m -42 0 a 42 42 0 1 1 84 0 a 32 32 0 1 0 -64 0 a 22 22 0 1 1 44 0 a 12 12 0 1 0 -24 0" stroke-linecap="round"/>
+          <path d="M30 150 C30 132 55 124 85 132 L195 132 C200 132 204 136 204 142 L204 156 C204 162 200 165 195 165 L40 165 C30 165 22 158 25 150 Z"/>
+          <path d="M195 138 Q205 110 210 95" stroke-linecap="round"/>
+          <path d="M203 138 Q218 118 224 102" stroke-linecap="round"/>
+        </g>
+        <circle cx="210" cy="95" r="3.5" fill="currentColor"/>
+        <circle cx="224" cy="102" r="3.5" fill="currentColor"/>
+        <circle cx="115" cy="95" r="3" fill="currentColor"/>
+      </svg>
+    </div>
+    <div class="meta">
+      <span class="num">04 · mono</span>
+      <h3>Spirale calda, su crema</h3>
+      <p>La spirale geometrica funziona benissimo come timbro o icona social.</p>
+    </div>
+  </article>
+
+  <article class="card">
+    <div class="preview dark">
+      <svg viewBox="0 0 240 200" xmlns="http://www.w3.org/2000/svg" color="#d4a75b">
+        <circle cx="115" cy="95" r="55" fill="currentColor" opacity=".25"/>
+        <circle cx="115" cy="95" r="38" fill="currentColor" opacity=".4"/>
+        <circle cx="115" cy="95" r="22" fill="currentColor" opacity=".7"/>
+        <circle cx="115" cy="95" r="8" fill="currentColor"/>
+        <path d="M30 160 L210 160 L195 130 L50 130 Z" fill="currentColor" opacity=".8"/>
+        <rect x="200" y="100" width="3" height="36" fill="currentColor" transform="rotate(-15 200 100)"/>
+        <rect x="212" y="105" width="3" height="36" fill="currentColor" transform="rotate(-25 212 105)"/>
+        <circle cx="206" cy="80" r="4" fill="currentColor"/>
+        <circle cx="222" cy="86" r="4" fill="currentColor"/>
+      </svg>
+    </div>
+    <div class="meta">
+      <span class="num">06 · mono</span>
+      <h3>Bauhaus oro</h3>
+      <p>Versione monocroma del concept geometrico, stessa silhouette ma più elegante.</p>
+    </div>
+  </article>
+</div>
+
+<p class="footer-note">Quale ti chiama di più? · scegli e te la integro nel sito</p>
+
+</body>
+</html>

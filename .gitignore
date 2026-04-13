@@ -1,0 +1,22 @@
+# dev/debug screenshots
+2k-*.png
+fhd-*.png
+mobile-*.png
+desktop-*.png
+site-*.png
+snail-*.png
+loghi-gallery.png
+tempolento-grid.png
+tempolento-ig.png
+
+# playwright mcp state
+.playwright-mcp/
+
+# python/node
+__pycache__/
+node_modules/
+*.log
+
+# system
+.DS_Store
+Thumbs.db

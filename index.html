@@ -1,0 +1,358 @@
+<!doctype html>
+<html lang="it">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#faf4e8">
+  <title>Tempolento — libri, giochi e tempo per crescere · Marostica</title>
+  <meta name="description" content="Tempolento di Silvia Gandini. Libreria per l'infanzia a Marostica: libri, giochi educativi, fasce e marsupi, pannolini lavabili, corsi e incontri per famiglie.">
+
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Tempolento · libreria per l'infanzia a Marostica">
+  <meta property="og:description" content="Libri, giochi di legno, fasce porta bebè e pannolini lavabili. Corsi e incontri per famiglie.">
+  <meta property="og:locale" content="it_IT">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ctext y='52' font-size='56'%3E%F0%9F%90%8C%3C/text%3E%3C/svg%3E">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;600&family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,700&family=DM+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<a class="skip-link" href="#home">Salta al contenuto</a>
+
+<!-- doodle texture -->
+<div class="grain" aria-hidden="true"></div>
+
+<header class="site-nav">
+  <a href="#home" class="logo" aria-label="Tempolento">
+    <svg class="logo-snail" viewBox="0 0 64 48" aria-hidden="true">
+      <path d="M6 36 C6 22, 20 14, 32 16 C46 18, 52 28, 46 36 C42 42, 32 40, 30 32 C28 26, 34 22, 38 26" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M6 36 L4 38 M46 36 L50 38 M50 16 L54 10 M54 12 L58 6" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/>
+      <circle cx="55" cy="9" r="1.6" fill="currentColor"/>
+      <circle cx="59" cy="5" r="1.6" fill="currentColor"/>
+    </svg>
+    <span class="logo-text">tempo<em>lento</em></span>
+  </a>
+  <button class="nav-toggle" aria-label="Apri menu" aria-expanded="false" aria-controls="primary-nav">
+    <span></span><span></span><span></span>
+  </button>
+  <nav id="primary-nav">
+    <a href="#chi-siamo">Chi siamo</a>
+    <a href="#negozio">In negozio</a>
+    <a href="#corsi">Corsi</a>
+    <a href="#contatti">Vieni a trovarci</a>
+  </nav>
+</header>
+
+<script>
+  (function () {
+    const btn  = document.querySelector('.nav-toggle');
+    const nav  = document.getElementById('primary-nav');
+    const body = document.body;
+
+    const open = () => {
+      body.classList.add('nav-open');
+      btn.setAttribute('aria-expanded', 'true');
+      btn.setAttribute('aria-label', 'Chiudi menu');
+    };
+    const close = () => {
+      body.classList.remove('nav-open');
+      btn.setAttribute('aria-expanded', 'false');
+      btn.setAttribute('aria-label', 'Apri menu');
+    };
+    const toggle = () => body.classList.contains('nav-open') ? close() : open();
+
+    btn.addEventListener('click', toggle);
+    nav.addEventListener('click', (e) => {
+      if (e.target.tagName === 'A') close();
+    });
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape' && body.classList.contains('nav-open')) {
+        close();
+        btn.focus();
+      }
+    });
+    /* chiudi automaticamente se si passa a desktop */
+    const mq = window.matchMedia('(min-width: 781px)');
+    mq.addEventListener('change', (e) => { if (e.matches) close(); });
+  })();
+</script>
+
+<!-- ───────────────────────── HERO ───────────────────────── -->
+<section id="home" class="hero">
+  <div class="hero-inner">
+    <p class="eyebrow">libreria per l'infanzia · Marostica</p>
+    <h1>
+      Prenditi il <span class="accent">tempo</span><br>
+      di andare <span class="handwritten">lento</span>.
+    </h1>
+    <p class="lede">
+      Libri, giochi di legno, fasce porta bebè e pannolini lavabili.
+      Uno spazio piccolo e lento dove le famiglie si fermano, sfogliano, chiedono,
+      e qualche volta restano a chiacchierare più del previsto.
+    </p>
+    <div class="hero-cta">
+      <a href="#corsi" class="btn btn-primary">Corsi e incontri</a>
+      <a href="#contatti" class="btn btn-ghost">Come raggiungerci</a>
+    </div>
+    <div class="hero-meta">
+      <span>🐌</span>
+      <span>Via Marsan 16C, Marostica</span>
+      <span aria-hidden="true">·</span>
+      <span>di Silvia Gandini</span>
+    </div>
+  </div>
+
+  <div class="hero-art" aria-hidden="true">
+    <svg viewBox="0 0 420 420">
+      <defs>
+        <radialGradient id="sun" cx="50%" cy="50%" r="50%">
+          <stop offset="0%" stop-color="#f0c876"/>
+          <stop offset="100%" stop-color="#c87054"/>
+        </radialGradient>
+      </defs>
+      <circle cx="210" cy="210" r="170" fill="url(#sun)" opacity=".25"/>
+      <circle cx="210" cy="210" r="140" fill="none" stroke="#3e2e22" stroke-width="1" stroke-dasharray="2 6" opacity=".4"/>
+      <!-- snail line continua (logo #2) -->
+      <g transform="translate(40 60) scale(1.55)" fill="none" stroke="#3e2e22" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round">
+        <!-- body + spiral shell, single line -->
+        <path d="M30 150 C30 90 90 50 140 65 C190 80 200 140 150 145 C110 148 100 105 130 95 C155 87 165 115 145 120"/>
+        <!-- foot tail -->
+        <path d="M30 150 L20 158"/>
+        <!-- antennae -->
+        <path d="M180 70 Q188 45 192 30"/>
+        <path d="M192 75 Q205 55 215 38"/>
+        <circle cx="192" cy="30" r="4" fill="#3e2e22" stroke="none"/>
+        <circle cx="215" cy="38" r="4" fill="#3e2e22" stroke="none"/>
+        <!-- book on top of the shell -->
+        <g transform="translate(98 38) rotate(-8)" fill="#faf4e8" stroke-width="3">
+          <rect x="0" y="0" width="60" height="42" rx="2"/>
+          <line x1="30" y1="0" x2="30" y2="42"/>
+          <line x1="10" y1="12" x2="24" y2="12"/>
+          <line x1="10" y1="22" x2="24" y2="22"/>
+          <line x1="36" y1="12" x2="50" y2="12"/>
+          <line x1="36" y1="22" x2="50" y2="22"/>
+        </g>
+      </g>
+      <!-- leaves -->
+      <g stroke="#8ba888" stroke-width="3" fill="#8ba888" fill-opacity=".35" stroke-linecap="round">
+        <path d="M60 340 q20 -30 50 -20 q-10 30 -50 20z"/>
+        <path d="M340 80 q25 -25 55 -10 q-15 30 -55 10z"/>
+        <path d="M350 320 q15 -30 45 -25 q-5 30 -45 25z"/>
+      </g>
+    </svg>
+  </div>
+</section>
+
+<!-- ───────────────────────── CHI SIAMO ───────────────────────── -->
+<section id="chi-siamo" class="chi">
+  <div class="col-text">
+    <p class="eyebrow">chi siamo</p>
+    <h2>Una libreria, un <span class="handwritten">respiro</span>.</h2>
+    <p>
+      Tempolento nasce dall'idea di Silvia Gandini: uno spazio per bambini e famiglie
+      dove i libri hanno il tempo di essere scelti con calma, dove i giochi sono di legno e
+      di stoffa, dove una fascia porta-bebè si prova davvero e si torna a casa sapendo come annodarla.
+    </p>
+    <p>
+      La lumaca non è solo un logo: è un piccolo promemoria.
+      Crescere, leggere, scegliere — tutte le cose belle hanno bisogno di tempo.
+    </p>
+    <blockquote>
+      «Non serve affrettarsi. Serve fermarsi al momento giusto.»
+    </blockquote>
+  </div>
+
+  <div class="col-pill">
+    <div class="pill">
+      <span class="num">508</span>
+      <span>post di storie, libri, letture</span>
+    </div>
+    <div class="pill pill-alt">
+      <span class="num">1,2k</span>
+      <span>famiglie ci seguono da vicino</span>
+    </div>
+    <div class="pill">
+      <span class="num">∞</span>
+      <span>tempo per ogni bambino che entra</span>
+    </div>
+  </div>
+</section>
+
+<!-- ───────────────────────── IN NEGOZIO ───────────────────────── -->
+<section id="negozio" class="negozio">
+  <header class="section-head">
+    <p class="eyebrow">in negozio</p>
+    <h2>Cosa trovi da noi</h2>
+    <p class="sub">Poche cose, scelte una a una. Nessuna plastica lampeggiante, nessuna fretta.</p>
+  </header>
+
+  <div class="cards">
+    <article class="card">
+      <div class="card-icon">
+        <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M8 10 L22 12 L22 40 L8 38 Z"/>
+          <path d="M40 10 L26 12 L26 40 L40 38 Z"/>
+          <path d="M22 12 L26 12"/>
+        </svg>
+      </div>
+      <h3>Libri per l'infanzia</h3>
+      <p>Albi illustrati, silent book, primi romanzi. Autori italiani e stranieri scelti uno a uno. Consigli su misura per ogni età.</p>
+    </article>
+
+    <article class="card">
+      <div class="card-icon">
+        <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+          <circle cx="16" cy="32" r="8"/>
+          <circle cx="32" cy="32" r="8"/>
+          <path d="M10 14 L24 6 L38 14 L24 22 Z"/>
+          <path d="M24 22 L24 32"/>
+        </svg>
+      </div>
+      <h3>Giochi educativi</h3>
+      <p>Legno, stoffa, materiali naturali. Costruzioni, incastri, giochi simbolici. Stimolano senza invadere.</p>
+    </article>
+
+    <article class="card">
+      <div class="card-icon">
+        <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M12 12 C12 8, 20 6, 24 10 C28 6, 36 8, 36 12 C36 22, 28 32, 24 36 C20 32, 12 22, 12 12Z"/>
+          <path d="M8 20 Q24 28, 40 20"/>
+          <circle cx="24" cy="16" r="2"/>
+        </svg>
+      </div>
+      <h3>Fasce e marsupi</h3>
+      <p>Portare i bambini è un gesto antico. Proviamo insieme fasce rigide, elastiche e marsupi ergonomici. Consulenze personalizzate.</p>
+    </article>
+
+    <article class="card">
+      <div class="card-icon">
+        <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M10 16 L38 16 L34 38 L14 38 Z"/>
+          <path d="M16 16 Q24 6, 32 16"/>
+          <path d="M18 26 L30 26 M20 32 L28 32"/>
+        </svg>
+      </div>
+      <h3>Pannolini lavabili</h3>
+      <p>Ti aiutiamo a capire quale fa per te. Prova, acquista, torna a chiedere. Perché spesso la sostenibilità passa dalle piccole cose.</p>
+    </article>
+  </div>
+</section>
+
+<!-- ───────────────────────── CORSI ───────────────────────── -->
+<section id="corsi" class="corsi">
+  <div class="corsi-inner">
+    <header class="section-head">
+      <p class="eyebrow">corsi e incontri</p>
+      <h2>Crescere insieme, <span class="handwritten">piano piano</span>.</h2>
+      <p class="sub">
+        Ogni mese in libreria organizziamo letture, laboratori e incontri per famiglie, educatori e
+        futuri genitori. Piccoli gruppi, grandi ascolti.
+      </p>
+    </header>
+
+    <div class="courses">
+      <article class="course">
+        <span class="tag">letture</span>
+        <h3>Storie ad alta voce</h3>
+        <p>Ogni sabato mattina, letture animate per bambini da 0 a 6 anni. Tappeto, cuscini, silenzio magico.</p>
+        <span class="when">sabato · 10:30</span>
+      </article>
+
+      <article class="course">
+        <span class="tag">babywearing</span>
+        <h3>Consulenza individuale</h3>
+        <p>Un'ora a tu per tu per imparare a portare il tuo bambino in fascia o marsupio in sicurezza.</p>
+        <span class="when">su appuntamento</span>
+      </article>
+
+      <article class="course">
+        <span class="tag">genitori</span>
+        <h3>Incontri con l'ostetrica</h3>
+        <p>Spazio per domande, dubbi e confronto. Allattamento, sonno, svezzamento. Senza giudizio.</p>
+        <span class="when">una volta al mese</span>
+      </article>
+
+      <article class="course">
+        <span class="tag">laboratorio</span>
+        <h3>Piccole mani grandi idee</h3>
+        <p>Laboratori manuali ispirati ai libri: colori naturali, terra, carta, stoffa. Dai 3 anni in su.</p>
+        <span class="when">il sabato pomeriggio</span>
+      </article>
+
+      <article class="course">
+        <span class="tag">educatori</span>
+        <h3>Formazione adulti</h3>
+        <p>Serate di formazione per educatori, insegnanti e chi vuole portare l'albo illustrato nella propria pratica.</p>
+        <span class="when">serali</span>
+      </article>
+
+      <article class="course">
+        <span class="tag">eco</span>
+        <h3>Pannolini lavabili 101</h3>
+        <p>Tutto quello che volevi sapere e non osavi chiedere. Materiali, lavaggi, routine, risparmio.</p>
+        <span class="when">ogni 2 mesi</span>
+      </article>
+    </div>
+
+    <p class="corsi-note">
+      Il calendario completo vive sulle storie in evidenza del nostro <a href="https://www.instagram.com/tempo._.lento/" target="_blank" rel="noopener">Instagram</a> — lo teniamo aggiornato lì.
+    </p>
+  </div>
+</section>
+
+<!-- ───────────────────────── MANIFESTO ───────────────────────── -->
+<section class="manifesto">
+  <p class="handwritten big">
+    «andiamo piano — <br>abbiamo molta strada davanti»
+  </p>
+  <p class="manifesto-sig">— una lumaca, probabilmente</p>
+</section>
+
+<!-- ───────────────────────── CONTATTI ───────────────────────── -->
+<section id="contatti" class="contatti">
+  <div class="contatti-inner">
+    <header class="section-head">
+      <p class="eyebrow">vieni a trovarci</p>
+      <h2>Ti aspettiamo con un libro aperto.</h2>
+    </header>
+
+    <div class="info-grid">
+      <div class="info-block">
+        <h4>Dove</h4>
+        <p>Via Marsan 16C<br>36063 Marostica (VI)</p>
+      </div>
+      <div class="info-block">
+        <h4>Quando</h4>
+        <p>mar–sab · 9:30 / 12:30<br>mar–ven · 15:30 / 19:00</p>
+      </div>
+      <div class="info-block">
+        <h4>Segui le storie</h4>
+        <p><a href="https://www.instagram.com/tempo._.lento/" target="_blank" rel="noopener">@tempo._.lento</a><br>per letture, novità, calendario</p>
+      </div>
+      <div class="info-block">
+        <h4>Scrivici</h4>
+        <p>Meglio un messaggio a mano<br>che una mail frettolosa.</p>
+      </div>
+    </div>
+
+    <a href="https://www.instagram.com/tempo._.lento/" class="btn btn-primary btn-big" target="_blank" rel="noopener">
+      Seguici su Instagram
+    </a>
+  </div>
+</section>
+
+<footer class="site-foot">
+  <div>
+    <span class="logo-text">tempo<em>lento</em></span>
+    <p>di Silvia Gandini · P.IVA — · Marostica</p>
+  </div>
+  <p class="foot-note">© Tempolento · Un piccolo spazio, grande abbastanza.</p>
+</footer>
+
+</body>
+</html>
