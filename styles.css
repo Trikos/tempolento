@@ -278,6 +278,15 @@ body.nav-open .nav-toggle span:nth-child(3) {
   padding: clamp(48px, 8vw, 160px) clamp(24px, 5vw, 120px) clamp(64px, 10vw, 180px);
   max-width: 1720px;
   margin: 0 auto;
+  position: relative;
+}
+.hero-inner, .hero-art { position: relative; z-index: 2; }
+
+/* ─────── sway delle 3 foglie (movimento guidato da JS con rAF + rumore) ─────── */
+.leaf-sway {
+  transform-box: fill-box;
+  transform-origin: 0% 50%;
+  will-change: transform;
 }
 .hero-inner { max-width: 760px; }
 .hero h1 span.accent { font-family: var(--serif); }
@@ -369,6 +378,18 @@ body.nav-open .nav-toggle span:nth-child(3) {
   color: var(--ink);
   background: rgba(200,112,84,.06);
   border-radius: 0 var(--r-md) var(--r-md) 0;
+}
+.col-text blockquote cite {
+  display: block;
+  font-style: normal;
+  font-family: var(--script);
+  font-size: 1.2rem;
+  color: var(--terra);
+  margin-top: 10px;
+}
+.col-text p em {
+  font-style: italic;
+  color: var(--terra-dark);
 }
 .col-pill {
   display: flex; flex-direction: column; gap: 18px;
@@ -549,6 +570,7 @@ body.nav-open .nav-toggle span:nth-child(3) {
   font-size: .95rem;
   position: relative;
 }
+.manifesto-sig em { font-style: italic; color: var(--gold); }
 
 /* ═══════════════════════════════════════════
    CONTATTI
@@ -587,6 +609,8 @@ body.nav-open .nav-toggle span:nth-child(3) {
 .site-foot .logo-text { color: var(--cream); }
 .site-foot .logo-text em { color: var(--gold); }
 .site-foot p { margin: 4px 0 0; color: var(--cream-3); font-size: .88rem; opacity: .75; }
+.site-foot a { color: var(--gold); border: 0; }
+.site-foot a:hover { color: var(--cream); }
 .foot-note {
   font-family: var(--script);
   font-size: 1.2rem;

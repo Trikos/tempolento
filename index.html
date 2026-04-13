@@ -5,11 +5,11 @@
   <meta name="viewport" content="width=device-width,initial-scale=1">
   <meta name="theme-color" content="#faf4e8">
   <title>Tempolento — libri, giochi e tempo per crescere · Marostica</title>
-  <meta name="description" content="Tempolento di Silvia Gandini. Libreria per l'infanzia a Marostica: libri, giochi educativi, fasce e marsupi, pannolini lavabili, corsi e incontri per famiglie.">
+  <meta name="description" content="Tempolento di Silvia Gandini, libreria per l'infanzia in Via Marsan 16C a Marostica (VI). Albi illustrati, giochi educativi, fasce e marsupi, pannolini lavabili. Incontri per mamme, caffè pedagogico, letture animate, laboratori e formazione sugli albi illustrati.">
 
   <meta property="og:type" content="website">
   <meta property="og:title" content="Tempolento · libreria per l'infanzia a Marostica">
-  <meta property="og:description" content="Libri, giochi di legno, fasce porta bebè e pannolini lavabili. Corsi e incontri per famiglie.">
+  <meta property="og:description" content="Il progetto di Silvia Gandini: libri, giochi di legno, fasce porta bebè, pannolini lavabili. Incontri, laboratori e corsi per rallentare il tempo delle famiglie.">
   <meta property="og:locale" content="it_IT">
   <meta name="twitter:card" content="summary_large_image">
 
@@ -48,39 +48,6 @@
   </nav>
 </header>
 
-<script>
-  (function () {
-    const btn  = document.querySelector('.nav-toggle');
-    const nav  = document.getElementById('primary-nav');
-    const body = document.body;
-
-    const open = () => {
-      body.classList.add('nav-open');
-      btn.setAttribute('aria-expanded', 'true');
-      btn.setAttribute('aria-label', 'Chiudi menu');
-    };
-    const close = () => {
-      body.classList.remove('nav-open');
-      btn.setAttribute('aria-expanded', 'false');
-      btn.setAttribute('aria-label', 'Apri menu');
-    };
-    const toggle = () => body.classList.contains('nav-open') ? close() : open();
-
-    btn.addEventListener('click', toggle);
-    nav.addEventListener('click', (e) => {
-      if (e.target.tagName === 'A') close();
-    });
-    document.addEventListener('keydown', (e) => {
-      if (e.key === 'Escape' && body.classList.contains('nav-open')) {
-        close();
-        btn.focus();
-      }
-    });
-    /* chiudi automaticamente se si passa a desktop */
-    const mq = window.matchMedia('(min-width: 781px)');
-    mq.addEventListener('change', (e) => { if (e.matches) close(); });
-  })();
-</script>
 
 <!-- ───────────────────────── HERO ───────────────────────── -->
 <section id="home" class="hero">
@@ -92,8 +59,8 @@
     </h1>
     <p class="lede">
       Libri, giochi di legno, fasce porta bebè e pannolini lavabili.
-      Uno spazio piccolo e lento dove le famiglie si fermano, sfogliano, chiedono,
-      e qualche volta restano a chiacchierare più del previsto.
+      Un luogo di condivisione e crescita, attraverso incontri, laboratori e corsi —
+      pensato per rallentare il vostro tempo e assaporare un po' di serenità.
     </p>
     <div class="hero-cta">
       <a href="#corsi" class="btn btn-primary">Corsi e incontri</a>
@@ -138,11 +105,11 @@
           <line x1="36" y1="22" x2="50" y2="22"/>
         </g>
       </g>
-      <!-- leaves -->
+      <!-- leaves (gentle sway) -->
       <g stroke="#8ba888" stroke-width="3" fill="#8ba888" fill-opacity=".35" stroke-linecap="round">
-        <path d="M60 340 q20 -30 50 -20 q-10 30 -50 20z"/>
-        <path d="M340 80 q25 -25 55 -10 q-15 30 -55 10z"/>
-        <path d="M350 320 q15 -30 45 -25 q-5 30 -45 25z"/>
+        <path class="leaf-sway leaf-sway-1" d="M60 340 q20 -30 50 -20 q-10 30 -50 20z"/>
+        <path class="leaf-sway leaf-sway-2" d="M340 80 q25 -25 55 -10 q-15 30 -55 10z"/>
+        <path class="leaf-sway leaf-sway-3" d="M350 320 q15 -30 45 -25 q-5 30 -45 25z"/>
       </g>
     </svg>
   </div>
@@ -151,19 +118,24 @@
 <!-- ───────────────────────── CHI SIAMO ───────────────────────── -->
 <section id="chi-siamo" class="chi">
   <div class="col-text">
-    <p class="eyebrow">chi siamo</p>
+    <p class="eyebrow">il mio piccolo mondo</p>
     <h2>Una libreria, un <span class="handwritten">respiro</span>.</h2>
     <p>
-      Tempolento nasce dall'idea di Silvia Gandini: uno spazio per bambini e famiglie
-      dove i libri hanno il tempo di essere scelti con calma, dove i giochi sono di legno e
-      di stoffa, dove una fascia porta-bebè si prova davvero e si torna a casa sapendo come annodarla.
+      Tempolento è il progetto di Silvia Gandini, nato dalla voglia di andare incontro
+      alle esigenze dei bambini, delle mamme e delle famiglie. Ogni cosa che trovate qui
+      dentro ha il suo perché, nulla è lasciato al caso: tutto è stato pensato per
+      rallentare il vostro tempo.
     </p>
     <p>
-      La lumaca non è solo un logo: è un piccolo promemoria.
-      Crescere, leggere, scegliere — tutte le cose belle hanno bisogno di tempo.
+      Il nome viene da <em>"Dammi retta non c'è fretta"</em>, un albo illustrato di
+      Caluna Editore che racconta di Peps, una chiocciolina che non amava essere lenta —
+      finché scopre che proprio la sua lentezza è un dono prezioso per gli amici.
+      Un po' ci rappresenta.
     </p>
     <blockquote>
-      «Non serve affrettarsi. Serve fermarsi al momento giusto.»
+      «Tutto è stato pensato per rallentare il vostro tempo,<br>
+      quando entrate in questo posto, e assaporare un po' di serenità e tranquillità.»
+      <cite>— Silvia</cite>
     </blockquote>
   </div>
 
@@ -200,8 +172,8 @@
           <path d="M22 12 L26 12"/>
         </svg>
       </div>
-      <h3>Libri per l'infanzia</h3>
-      <p>Albi illustrati, silent book, primi romanzi. Autori italiani e stranieri scelti uno a uno. Consigli su misura per ogni età.</p>
+      <h3>Albi illustrati</h3>
+      <p>Dai classici che hanno fatto la storia della letteratura per l'infanzia fino alle piccole case editrici indipendenti come Caluna. Consigli su misura per ogni età.</p>
     </article>
 
     <article class="card">
@@ -214,7 +186,7 @@
         </svg>
       </div>
       <h3>Giochi educativi</h3>
-      <p>Legno, stoffa, materiali naturali. Costruzioni, incastri, giochi simbolici. Stimolano senza invadere.</p>
+      <p>Legno naturale e materiali di qualità. Motricità fine, logica, attenzione a partire dai 2 anni. E la linea Smart Games per il problem solving in viaggio.</p>
     </article>
 
     <article class="card">
@@ -226,7 +198,7 @@
         </svg>
       </div>
       <h3>Fasce e marsupi</h3>
-      <p>Portare i bambini è un gesto antico. Proviamo insieme fasce rigide, elastiche e marsupi ergonomici. Consulenze personalizzate.</p>
+      <p>Portare i bambini è un gesto antico. Proviamo insieme fasce rigide, elastiche e marsupi ergonomici, con una consulenza personalizzata per ogni famiglia.</p>
     </article>
 
     <article class="card">
@@ -238,7 +210,7 @@
         </svg>
       </div>
       <h3>Pannolini lavabili</h3>
-      <p>Ti aiutiamo a capire quale fa per te. Prova, acquista, torna a chiedere. Perché spesso la sostenibilità passa dalle piccole cose.</p>
+      <p>Ti aiutiamo a capire quale fa per te. Prova, acquista, torna a chiedere. La sostenibilità passa dalle piccole cose di tutti i giorni.</p>
     </article>
   </div>
 </section>
@@ -257,50 +229,64 @@
 
     <div class="courses">
       <article class="course">
-        <span class="tag">letture</span>
-        <h3>Storie ad alta voce</h3>
-        <p>Ogni sabato mattina, letture animate per bambini da 0 a 6 anni. Tappeto, cuscini, silenzio magico.</p>
-        <span class="when">sabato · 10:30</span>
-      </article>
-
-      <article class="course">
-        <span class="tag">babywearing</span>
-        <h3>Consulenza individuale</h3>
-        <p>Un'ora a tu per tu per imparare a portare il tuo bambino in fascia o marsupio in sicurezza.</p>
-        <span class="when">su appuntamento</span>
+        <span class="tag">mamme</span>
+        <h3>Incontro per mamme in gravidanza e post-parto</h3>
+        <p>Un luogo aperto a tutte, con Valeria, tra tisane e domande. Non serve iscriversi: se sentite il bisogno di una chiacchierata speciale, venite.</p>
+        <span class="when">ogni martedì mattina</span>
       </article>
 
       <article class="course">
         <span class="tag">genitori</span>
-        <h3>Incontri con l'ostetrica</h3>
-        <p>Spazio per domande, dubbi e confronto. Allattamento, sonno, svezzamento. Senza giudizio.</p>
-        <span class="when">una volta al mese</span>
+        <h3>Caffè pedagogico</h3>
+        <p>Incontri di condivisione sul crescere insieme: emozioni, conflitti in famiglia, relazioni. Mediati da Paola Celeghin, pedagogista clinico.</p>
+        <span class="when">su programmazione</span>
+      </article>
+
+      <article class="course">
+        <span class="tag">autori</span>
+        <h3>Presentazioni con gli autori</h3>
+        <p>Lorenza Farina, Carlotta Gruppioni di Caluna Editore, Maria Teresa Nardi. Incontri diretti con chi scrive per l'infanzia, spesso con laboratorio per i bambini a seguire.</p>
+        <span class="when">appuntamenti mensili</span>
       </article>
 
       <article class="course">
         <span class="tag">laboratorio</span>
-        <h3>Piccole mani grandi idee</h3>
-        <p>Laboratori manuali ispirati ai libri: colori naturali, terra, carta, stoffa. Dai 3 anni in su.</p>
-        <span class="when">il sabato pomeriggio</span>
+        <h3>Laboratori creativi per bambini</h3>
+        <p>Ci si diverte, si impara, si sta insieme con adulti che rispettano i tempi del bambino. Conigliotti di Pasqua, laboratori dei 5 sensi, stagionali.</p>
+        <span class="when">dai 3 anni · gratuiti</span>
       </article>
 
       <article class="course">
-        <span class="tag">educatori</span>
-        <h3>Formazione adulti</h3>
-        <p>Serate di formazione per educatori, insegnanti e chi vuole portare l'albo illustrato nella propria pratica.</p>
-        <span class="when">serali</span>
+        <span class="tag">uncinetto</span>
+        <h3>Crochet Therapy</h3>
+        <p>In collaborazione con Andrea della Crochet Therapy: uncinetto con i bambini per riscoprire la manualità lontano dagli schermi.</p>
+        <span class="when">dai 5 anni · su programmazione</span>
       </article>
 
       <article class="course">
-        <span class="tag">eco</span>
-        <h3>Pannolini lavabili 101</h3>
-        <p>Tutto quello che volevi sapere e non osavi chiedere. Materiali, lavaggi, routine, risparmio.</p>
-        <span class="when">ogni 2 mesi</span>
+        <span class="tag">formazione</span>
+        <h3>Formazione sugli albi illustrati</h3>
+        <p>Per insegnanti, educatrici dei nidi e pedagogiste. Percorsi pratici guidati da Paola Celeghin ed Elisa Alessandri, con attestato e bibliografia.</p>
+        <span class="when">ciclo annuale</span>
+      </article>
+
+      <article class="course">
+        <span class="tag">studio</span>
+        <h3>Sportello metodo di studio</h3>
+        <p>Per ragazzi che studiano tanto ma faticano a vedere risultati. Lettura efficace, sottolineatura strategica, mappe mentali. Individuale o in piccolo gruppo.</p>
+        <span class="when">su prenotazione</span>
+      </article>
+
+      <article class="course">
+        <span class="tag">letture</span>
+        <h3>Letture ad alta voce</h3>
+        <p>Albi letti a bambini dai 3 anni, spesso seguiti da un laboratorio creativo. Il nostro modo preferito di passare un pomeriggio.</p>
+        <span class="when">nei weekend</span>
       </article>
     </div>
 
     <p class="corsi-note">
-      Il calendario completo vive sulle storie in evidenza del nostro <a href="https://www.instagram.com/tempo._.lento/" target="_blank" rel="noopener">Instagram</a> — lo teniamo aggiornato lì.
+      Il calendario completo vive sulle storie in evidenza del nostro <a href="https://www.instagram.com/tempo._.lento/" target="_blank" rel="noopener">Instagram</a> — per info e iscrizioni WhatsApp al <a href="https://wa.me/393384979286" target="_blank" rel="noopener">338 497 9286</a>.
     </p>
   </div>
 </section>
@@ -308,9 +294,9 @@
 <!-- ───────────────────────── MANIFESTO ───────────────────────── -->
 <section class="manifesto">
   <p class="handwritten big">
-    «andiamo piano — <br>abbiamo molta strada davanti»
+    «Peps non amava essere lenta — <br>poi scoprì che la sua lentezza<br>era un dono prezioso»
   </p>
-  <p class="manifesto-sig">— una lumaca, probabilmente</p>
+  <p class="manifesto-sig">— da <em>«Dammi retta non c'è fretta»</em>, Caluna Editore</p>
 </section>
 
 <!-- ───────────────────────── CONTATTI ───────────────────────── -->
@@ -324,19 +310,19 @@
     <div class="info-grid">
       <div class="info-block">
         <h4>Dove</h4>
-        <p>Via Marsan 16C<br>36063 Marostica (VI)</p>
+        <p>Via Marsan 16C<br>36063 Marostica (VI)<br>provincia di Vicenza</p>
       </div>
       <div class="info-block">
-        <h4>Quando</h4>
-        <p>mar–sab · 9:30 / 12:30<br>mar–ven · 15:30 / 19:00</p>
+        <h4>Telefono</h4>
+        <p><a href="tel:+393384979286">338 497 9286</a><br>meglio ancora su <a href="https://wa.me/393384979286" target="_blank" rel="noopener">WhatsApp</a></p>
       </div>
       <div class="info-block">
         <h4>Segui le storie</h4>
-        <p><a href="https://www.instagram.com/tempo._.lento/" target="_blank" rel="noopener">@tempo._.lento</a><br>per letture, novità, calendario</p>
+        <p><a href="https://www.instagram.com/tempo._.lento/" target="_blank" rel="noopener">@tempo._.lento</a><br>calendario e novità</p>
       </div>
       <div class="info-block">
-        <h4>Scrivici</h4>
-        <p>Meglio un messaggio a mano<br>che una mail frettolosa.</p>
+        <h4>In libreria</h4>
+        <p>Vi aspetto con una tisana<br>e una storia da leggere.</p>
       </div>
     </div>
 
@@ -349,10 +335,74 @@
 <footer class="site-foot">
   <div>
     <span class="logo-text">tempo<em>lento</em></span>
-    <p>di Silvia Gandini · P.IVA — · Marostica</p>
+    <p>di Silvia Gandini · Via Marsan 16C, Marostica (VI) · <a href="tel:+393384979286">338 497 9286</a></p>
   </div>
   <p class="foot-note">© Tempolento · Un piccolo spazio, grande abbastanza.</p>
 </footer>
+
+<script>
+  /* ─── hamburger menu ─── */
+  (function () {
+    const btn  = document.querySelector('.nav-toggle');
+    const nav  = document.getElementById('primary-nav');
+    const body = document.body;
+
+    const open = () => {
+      body.classList.add('nav-open');
+      btn.setAttribute('aria-expanded', 'true');
+      btn.setAttribute('aria-label', 'Chiudi menu');
+    };
+    const close = () => {
+      body.classList.remove('nav-open');
+      btn.setAttribute('aria-expanded', 'false');
+      btn.setAttribute('aria-label', 'Apri menu');
+    };
+    const toggle = () => body.classList.contains('nav-open') ? close() : open();
+
+    btn.addEventListener('click', toggle);
+    nav.addEventListener('click', (e) => {
+      if (e.target.tagName === 'A') close();
+    });
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape' && body.classList.contains('nav-open')) {
+        close();
+        btn.focus();
+      }
+    });
+    const mq = window.matchMedia('(min-width: 781px)');
+    mq.addEventListener('change', (e) => { if (e.matches) close(); });
+  })();
+
+  /* ─── foglie: movimento random organico via rAF ─── */
+  (function () {
+    if (matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+    const leaves = [...document.querySelectorAll('.leaf-sway')];
+    if (!leaves.length) return;
+
+    const rand = (a, b) => a + Math.random() * (b - a);
+    const state = leaves.map(() => ({
+      t:     rand(0, 10),
+      freq:  rand(0.35, 0.75),
+      amp:   rand(12, 20),
+      noise: 0,
+    }));
+
+    let prev = performance.now();
+    function tick(now) {
+      const dt = Math.min((now - prev) / 1000, 0.1);
+      prev = now;
+      state.forEach((s, i) => {
+        s.t += dt;
+        s.noise += (Math.random() - 0.5) * 3.6 * dt;
+        s.noise *= 0.94;
+        const angle = Math.sin(s.t * s.freq) * s.amp + s.noise * 4;
+        leaves[i].style.transform = 'rotate(' + angle.toFixed(2) + 'deg)';
+      });
+      requestAnimationFrame(tick);
+    }
+    requestAnimationFrame(tick);
+  })();
+</script>
 
 </body>
 </html>
